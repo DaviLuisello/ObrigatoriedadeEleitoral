@@ -34,3 +34,12 @@ ObrigatoriedadeEleitoral/
 │   ├── ObrigatoriedadeEleitoral.java         # Versão em linha de comando (Console)
 │   └── ObrigatoriedadeEleitoralGrafica.java  # Versão com interface gráfica (Swing)
 └── README.md
+
+## Autor
+
+**Davi Luisello Leão Dias Vianna**  
+Estudante de Engenharia de Software na Universidade de Brasília (UnB — FCTE)
+
+* **LinkedIn:** [linkedin.com/in/davi-luisello-77a7093a9](https://www.linkedin.com/in/davi-luisello-77a7093a9/)
+* **GitHub:** [github.com/DaviLuisello](https://github.com/DaviLuisello)
+* **E-mail:** davileaovianna@gmail.com
